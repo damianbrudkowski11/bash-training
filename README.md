@@ -1,3 +1,19 @@
+# Zadanie 0.5: Popsuty skrypt
+
+Co nie działało:
+
+- mkdir -p $KATALOG: bez cudzysłowu powstały dwa katalogi (moje, pliki). zmieniłem na: "$KATALOG".
+
+- $KATALOG/notatka.txt: błąd „ambiguous redirect” przez rozbicie zmiennej na słowa. zmieniłem na: "$KATALOG/notatka.txt".
+- $SRODOWSKO: literówka dawała pusty napis zamiast sit. poprawna nazwa $SRODOWISKO.
+grep "\.page$": brak plików .page który zatrzymywał skrypt. Naprawa: || true wewnątrz nawiasu i sprawdzenie, czy pliki.txt istnieje.
+
+Co robią opcje
+
+-e: kończy skrypt po poleceniu z niezerowym kodem.
+-u: traktuje nieustawioną zmienną jako błąd.
+-o pipefail: kod potoku to kod pierwszego polecenia, które zawiodło.
+
 # Zadanie 1: przejdź pipeline DT – rozwiązanie
 
 | # | Scenariusz |
