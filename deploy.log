@@ -1,0 +1,6 @@
+2026-11-10 14:02:11 INFO  Deploy started: sit
+2026-11-10 14:02:15 INFO  Components: 42
+2026-11-10 14:03:01 ERROR OrderService.cls: Variable does not exist: acct (line 18)
+2026-11-10 14:03:01 WARN  Test coverage 74%
+2026-11-10 14:03:02 ERROR OrderTrigger.trigger: Invalid type: Ordr (line 3)
+2026-11-10 14:03:05 INFO  Deploy finished
